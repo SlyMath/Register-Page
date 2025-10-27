@@ -37,17 +37,6 @@ Un formulaire d'inscription moderne et sécurisé avec validation en temps réel
 - CSS3
 - JavaScript
 
-## 📁 Structure des Fichiers
-
-```
-Register Page/
-│
-├── signup.html      # Page d'inscription
-├── style.css        # Styles et animations
-├── validation.js    # Logique de validation
-└── README.md        # Documentation
-```
-
 ## 🚀 Installation
 
 1. Clonez le dépôt ou téléchargez les fichiers
